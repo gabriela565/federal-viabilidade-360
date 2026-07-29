@@ -1,0 +1,27 @@
+FEDERAL VIABILIDADE 360 — PROTÓTIPO DEMONSTRATIVO
+
+COMO ABRIR
+1. Descompacte a pasta.
+2. Dê dois cliques em index.html.
+3. Use qualquer e-mail e a senha já preenchida.
+4. Para a reunião, abra preferencialmente no Google Chrome em tela cheia.
+
+ROTEIRO DE DEMONSTRAÇÃO
+1. Faça login.
+2. Explique o teste gratuito de 7 dias.
+3. Abra a Visão geral.
+4. Clique nos três lotes do mapa:
+   - Verde: viabilidade preliminar favorável.
+   - Amarelo: condicionantes.
+   - Vermelho: restrição relevante.
+5. Abra “Gerar relatório” para imprimir ou salvar em PDF.
+6. Mostre a aba “Fontes conectáveis”.
+7. Finalize em Administração, mostrando usuários e licença.
+
+IMPORTANTE
+- Todos os imóveis e parâmetros são fictícios e estão identificados como demonstração.
+- O protótipo não está conectado ao ESIG, Plano Diretor, LPUOS ou Diário Oficial.
+- A próxima fase é integrar fontes oficiais, banco geográfico, regras e autenticação real.
+
+FRASE DE ABERTURA
+“A Federal não vai apenas mostrar onde está o imóvel. Vai mostrar o que aquele endereço pode se tornar.”
